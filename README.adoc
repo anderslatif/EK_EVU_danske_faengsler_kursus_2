@@ -1,1 +1,143 @@
-= EK EVU - Danske Fængsler Kursus 2
+= Danske Fængsler - Foundational Linux
+
+// == About the course
+
+// link:00._Course_Material/00._Meta_Course_Material/about_the_course.md[About the course]
+
+== Semester Plan
+
+**Taught on**: Monday, Tuesday, Wednesday
+
+[width="100%",cols="5%,10%,5%,10%,6%,32%,32%",options="header"]
+|===
+| # | Date | Time | Room | Teacher | Topics / Slides | Exercises
+
+// ------------------------------------------------------------------------------------------------------------------------------------------------
+
+| 1
+| Dec. 7th
+| 09:00 - 11:40
+| GBG.A351
+| Jon
+a|
+* *Grundbegreber:* hvad er en shell, en terminal og en server, sammenlignet med de Windows-begreber, de kender
+* *Fra Windows til Linux:* ingen drevbogstaver, `/` i stedet for `+\+`, forskel på store og små bogstaver, og skjulte filer der starter med `.`
+* *Mappestrukturen:*
+** `/etc` - konfiguration (i stedet for registreringsdatabasen)
+** `/var` - logs og data
+** `/home`, `/opt`, `/tmp` og `/usr`
+* *"Alt er en fil":* konfiguration er tekstfiler, som man redigerer direkte
+* *Navigation:* `pwd`, `ls -la`, `cd`, absolutte og relative stier, `~` og tab-completion
+* *Effektivt arbejde i shellen:* `history`, `Ctrl+R`, `!!`, `Ctrl+C`, `Ctrl+L` og piletasterne
+* *Filer og mapper:* `mkdir -p`, `touch`, `cp -r`, `mv`, `rm -r` og wildcards
++
+WARNING: Der er ingen papirkurv!
+* *Links:* `ln -s` som Linux' svar på genveje
+* *Rettigheder:* `sudo` som Linux' svar på "Kør som administrator"
+* *Find hjælp:* `man`, `--help`, `type` og `which`
+* *Teksteditoren Nano:* øvelse i at redigere en rigtig konfigurationsfil
+* *PowerShell vs. Linux:*
++
+[cols="1,1",options="header"]
+!===
+! PowerShell      ! Linux
+! `Get-ChildItem` ! `ls`
+! `Get-Content`   ! `cat`
+! `Set-Location`  ! `cd`
+! `Copy-Item`     ! `cp`
+!===
+a|
+
+// ------------------------------------------------------------------------------------------------------------------------------------------------
+
+| 2
+| Dec. 7th
+| 12:20 - 15:00
+| GBG.A351
+| Jon
+a|
+* *Vis indhold:* `cat`, `less`, `head`, `tail -f`
+* *Logfiler:* `/var/log` og grundlæggende `journalctl`, som Linux' svar på Event Viewer
+* *Søgning med `grep`:* `-i`, `-r`, `-v`, `-n` og simple regulære udtryk (`+^+`, `+$+`, `+.*+`)
+* *Søgning med `find`:* efter navn, størrelse og ændringstid (`-name`, `-size`, `-mtime`) samt `-exec`
+* *Pipes og omdirigering:* `{vbar}`, `+>+`, `+>>+`, `+2>+` og `tee` sammen med `sort`, `uniq` og `wc`
+* *Udtræk og bearbejd tekst:* `cut`, `+awk '{print $1}'+` og `sed 's/gammel/ny/'`
+* *Sammenlign filer:* `diff`, f.eks. før og efter en ændring i en konfigurationsfil
+* *Diskplads:* `df -h` og `du -sh`, så man kan finde ud af, hvad der fylder
+* *Arkiver:* `tar` og `gzip`, f.eks. til backup af `/etc` før en ændring
+* *Afsluttende øvelse:* 🔍 analysér en logfil og find de IP-adresser, der har flest mislykkede login-forsøg
+a|
+
+// ------------------------------------------------------------------------------------------------------------------------------------------------
+
+| 3
+| Dec. 8th
+| 09:00 - 11:40
+| GBG.A351
+| Jon
+a|
+* *Pakkehåndtering:* `apt update/upgrade/install`, `snap` og kort om Ubuntu Pro
+* *Miljø:* variabler, `PATH`, `.bashrc` og aliaser
+* *Netværkstjek:* `ip a`, `ping`, `ss -tlnp` og `curl`, også mod HTTP-API'erne i OpenSearch, APISIX og RabbitMQ
+* *Afsluttende øvelse:* 🔧 fejlfind en service, der ikke virker, med alt det lærte
+a|
+
+// ------------------------------------------------------------------------------------------------------------------------------------------------
+
+| 4
+| Dec. 8th
+| 12:20 - 15:00
+| GBG.A351
+| Anders
+a|
+link:00._Course_Material/04./02._Slides/01._Refresh_Terminal_Commands.md[01. Refresh Terminal Commands]
+
+link:00._Course_Material/04./02._Slides/02._Linux_Distros.md[02. Linux Distros]
+
+link:00._Course_Material/04./02._Slides/03._Text_Editors.md[03. Text Editors]
+
+link:00._Course_Material/04./02._Slides/04._Bash.md[04. Bash]
+
+link:00._Course_Material/04./02._Slides/05._Docker.md[05. Docker]
+a|
+
+// ------------------------------------------------------------------------------------------------------------------------------------------------
+
+| 5
+| Dec. 9th
+| 09:00 - 11:40
+| GBG.A210
+| Anders
+a|
+link:00._Course_Material/05./02._Slides/01._Ownership_and_File_Permissions.md[01. Ownership and File Permissions]
+
+link:00._Course_Material/05./02._Slides/02._Processes.md[02. Processes]
+a|
+link:00._Course_Material/05./01._Exercises/01._User_Management.md[01. User Management]
+
+link:00._Course_Material/05./01._Exercises/02._Running_and_Killing_Processes.md[02. Running and Killing Processes]
+
+// ------------------------------------------------------------------------------------------------------------------------------------------------
+
+| 6
+| Dec. 9th
+| 12:20 - 15:00
+| GBG.A210
+| Anders
+a|
+link:00._Course_Material/06./02._Slides/01._Bash_Scripting.md[01. Bash Scripting]
+
+link:00._Course_Material/06./02._Slides/02._SSH.md[02. SSH]
+
+link:00._Course_Material/06./02._Slides/03._Networking_Tools.md[03. Networking Tools]
+
+link:00._Course_Material/06./02._Slides/04._tmux.md[04. tmux]
+a|
+link:00._Course_Material/06./01._Exercises/01._Linux_Terminal_Exercises.md[01. Linux Terminal Exercises]
+
+link:00._Course_Material/06./01._Exercises/02._Bashcrawl.md[02. Bashcrawl]
+
+
+// ------------------------------------------------------------------------------------------------------------------------------------------------
+
+|===
