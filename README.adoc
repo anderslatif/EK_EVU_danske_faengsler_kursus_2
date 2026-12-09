@@ -132,6 +132,8 @@ link:00._Course_Material/06./02._Slides/02._SSH.md[02. SSH]
 link:00._Course_Material/06./02._Slides/03._Networking_Tools.md[03. Networking Tools]
 
 link:00._Course_Material/06./02._Slides/04._tmux.md[04. tmux]
+
+link:00._Course_Material/06./02._Slides/05._Firewalls.md[01. Linux Terminal Exercises]
 a|
 link:00._Course_Material/06./01._Exercises/01._Linux_Terminal_Exercises.md[01. Linux Terminal Exercises]
 
